@@ -1,6 +1,6 @@
-# [Share / 互助] Muse invite code ZD0F83 — 1B tokens both ways, redeem within 48h (2 left)（免费分享，还剩2次，双方各得10亿词元）
+# [Share / 互助] Muse invite code ZD0F83 — 1B tokens both ways, redeem within 48h (1 left)（免费分享，还剩1次，双方各得10亿词元）
 
-免费分享我本人的 Muse 邀请码：**ZD0F83**（2026-12-31 发布，还剩 2 次，先到先得，剩余次数以 Muse 邀请页显示为准）。
+免费分享我本人的 Muse 邀请码：**ZD0F83**（2026-12-31 发布，还剩 1 次，先到先得，剩余次数以 Muse 邀请页显示为准）。
 
 加入链接：https://muse.ai/join
 
@@ -14,7 +14,7 @@
 
 ---
 
-Sharing my own Muse invite code for free: **ZD0F83** (posted Dec 31, 2026; 2 uses left, first come first served, remaining uses per the Muse invite screen).
+Sharing my own Muse invite code for free: **ZD0F83** (posted Dec 31, 2026; 1 use left, first come first served, remaining uses per the Muse invite screen).
 
 Join at https://muse.ai/join, then redeem within **48 hours** of joining (opening the join link alone does not apply the code — enter it manually):
 - App: Settings > Redeem referral code, enter **ZD0F83** and confirm
